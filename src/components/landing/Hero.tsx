@@ -4,7 +4,7 @@ import { ArrowRight, Sparkles } from "lucide-react";
 const Hero = () => {
   return (
     <section className="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden mesh-bg">
-      {/* Decorative blobs — pure CSS, GPU-friendly */}
+      {/* Decorative blobs */}
       <div
         aria-hidden
         className="absolute -top-24 -left-20 h-72 w-72 rounded-full bg-primary/30 blur-3xl animate-blob"
@@ -28,15 +28,20 @@ const Hero = () => {
           </div>
 
           <h1
-            className="mt-6 font-display font-bold text-5xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tight animate-fade-in-up"
-            style={{ animationDelay: "80ms" }}
-          >
-            Build bold.{" "}
-            <span className="gradient-text bg-[length:200%_200%] animate-gradient-shift">
-              Ship fast.
-            </span>{" "}
-            Stay you.
-          </h1>
+  className="mt-6 text-5xl sm:text-6xl md:text-7xl leading-[1.15] animate-fade-in-up"
+  style={{
+    animationDelay: "80ms",
+    fontFamily: "'Syne', sans-serif",
+    fontWeight: 600,
+    letterSpacing: "-0.01em",
+  }}
+>
+  Build bold.{" "}
+  <span className="gradient-text bg-[length:200%_200%] animate-gradient-shift">
+    Ship fast.
+  </span>{" "}
+  Stay you.
+</h1>
 
           <p
             className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto animate-fade-in-up"

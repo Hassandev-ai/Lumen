@@ -9,7 +9,6 @@ import Footer from "@/components/landing/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background font-sans">
-      <Navbar />
       <main>
         <Hero />
         <Features />
